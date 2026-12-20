@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+~$*
+/lab1/[Dd]ataset/
+/lab1/my_images/
+/lab1/*.csv
+/lab1/corrupted_images.txt

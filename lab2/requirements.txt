@@ -1,0 +1,5 @@
+torch>=2.6
+torchvision>=0.21
+matplotlib>=3.8
+Pillow>=10
+scikit-learn
